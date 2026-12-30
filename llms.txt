@@ -1,0 +1,10 @@
+# The cost of comparing hidden Pauli axes
+
+> For locally axis-hidden comparisons on three-colorable graphs at fixed per-edge error below 1/18, the minimum real-source total correlation is proportional to the edge contraction distance to bipartiteness.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — Which graph constraints force a shared record?
+- [Learning route](learning/README.md) — What can a single source hide?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
